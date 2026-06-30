@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "preview-app",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8420", "--directory", "/tmp"],
+      "port": 8420
+    },
+    {
+      "name": "app-interface",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "4173", "--directory", "/Users/aka.dk/Desktop/tizoon-app/playground/app-interface"],
+      "port": 4173
+    }
+  ]
+}
